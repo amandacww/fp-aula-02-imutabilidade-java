@@ -1,5 +1,5 @@
 import exercicios.*;
-
+//testando
 /**
  * Classe para você testar suas implementações.
  * Veja o README para mais detalhes.
